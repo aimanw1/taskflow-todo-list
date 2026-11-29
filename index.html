@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">PERSONAL PRODUCTIVITY</p>
+      <h1>TaskFlow</h1>
+      <p class="subtitle">Make today count, one task at a time.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Add a task..." autocomplete="off" required maxlength="120">
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="toolbar">
+      <div id="task-count">0 tasks left</div>
+      <div class="filters" role="group" aria-label="Task filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+    </section>
+
+    <ul id="task-list" aria-live="polite"></ul>
+    <div id="empty-state" class="empty-state">You're all caught up. Add a task to get started!</div>
+
+    <footer>
+      <button id="clear-completed" class="clear-btn">Clear completed</button>
+      <span>Tasks are saved in this browser.</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
